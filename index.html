@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miguel Anthony - Portfólio</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="preloader">
+  <div class="spinner"></div>
+</div>
+
+  <header>
+    <div class="logo" id="logoo">Miguel Anthony</div>
+    <nav class="nav">
+      <a href="#" id="logoo">início</a>
+      <a href="#sobre" id="logoo">sobre</a>
+      <a href="#projetos" id="logoo">meus projetos</a>
+      <a href="#contato" id="logoo">contato</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+      <span class="sun-icon">☀️</span>
+      <span class="moon-icon">🌙</span>
+  </button>
+  </header>
+  <main>
+    <section class="profile-section">
+      <div class="profile-info">
+        <p>Olá, Meu nome é</p>
+        <div class="wave-container">
+          <h1 class="wave-text">
+              <span>M</span><span>I</span><span>G</span><span>U</span><span>E</span><span>L</span><br>
+              <span>A</span><span>N</span><span>T</span><span>H</span><span>O</span><span>N</span><span>Y</span>
+          </h1>
+      </div>
+        <p>Desenvolvedor Front-end</p>
+      </div>
+      <div class="profile-pic-wrapper">
+        <img class="profile-pic" src="IMG_5616 (1).jpeg" alt="Miguel Anthony">
+  
+      </div>
+    </section>
+    <section id="sobre">
+      <h2>sobre.</h2>
+      <p>Meu nome é Miguel Anthony de Oliveira, moro em Belo Horizonte, Minas Gerais, e sou estudante do COTEMIG, onde estou aprofundando meus conhecimentos na área de tecnologia e informática. Desde cedo, sempre tive interesse em entender como os sites e aplicativos funcionam, o que despertou em mim a vontade de seguir carreira como desenvolvedor front-end.</p>
+      <ul class="timeline">
+        <li>
+          <strong>Colégio Cotemig Floresta 2024 - 2026</strong><br>
+          Sou aluno do COTEMIG, em Belo Horizonte, onde estudo informática e me preparo para atuar na área de tecnologia. No curso, aprendo programação, desenvolvimento web, lógica de programação, banco de dados e criação de projetos práticos. Também desenvolvo habilidades em HTML, CSS, JavaScript e outras ferramentas essenciais para a carreira de desenvolvedor front-end. As aulas práticas e os projetos me permitem aplicar o conhecimento e ganhar experiência real para o mercado de trabalho.
+        </li>
+        <li>
+          <strong>RP Gráfica & Lan House Ouvidor Junho de 2024 - Agosto 2024 </strong><br>
+          Trabalhei como Atendente / Auxiliar de Serviços na RP Gráfica & Lan House – Galeria Ouvidor, onde desempenhei diversas funções voltadas tanto para o atendimento ao cliente quanto para a organização interna da empresa. Atendia clientes presencialmente e por telefone, esclarecendo dúvidas, oferecendo suporte e garantindo que cada serviço fosse realizado de forma eficiente. Além disso, auxiliava na manutenção e organização da loja, controle de estoque, preparo de materiais gráficos e suporte às atividades diárias da equipe.
+        </li>
+      </ul>
+    </section>
+
+    <main class="main-content">
+      <h2 class="page-title">meus projetos.</h2>
+      
+      <div class="cards-grid">
+          <div class="card" data-card="1">
+            
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 1</h3>
+                  <p class="card-description">Hardwares by Anthony</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="2">
+             
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 2</h3>
+                  <p class="card-description">BELARA</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="3">
+            
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 3</h3>
+                  <p class="card-description">BITMAP</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="4">
+          
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 4</h3>
+                  <p class="card-description">E-commerce</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="5">
+           
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 5</h3>
+                  <p class="card-description">Tulen</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="6">
+         
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 6</h3>
+                  <p class="card-description">Portfólio Design</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="7">
+           
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 7</h3>
+                  <p class="card-description">M.I.G.S</p>
+              </div>
+          </div>
+
+          <div class="card" data-card="8">
+             
+              <div class="card-content">
+                  <h3 class="card-title">Projeto 8</h3>
+                  <p class="card-description">Cisco Packet Tracer</p>
+              </div>
+          </div>
+      </div>
+  </main>
+
+
+    <section id="contato" class="contact-section">
+  <h2>contato.</h2>
+  <form action="/enviar" method="post" enctype="multipart/form-data">
+      
+ 
+
+      <label for="nome">Nome:</label>
+      <input
+        type="text"
+        id="nome"
+        name="nome"
+        placeholder="Digite seu nome"
+        required
+        maxlength="50"
+      />
+
+      <label for="email">E-mail:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="exemplo@dominio.com"
+        required
+      />
+
+     
+      <label for="mensagem">Mensagem:</label>
+      <textarea
+        id="mensagem"
+        name="mensagem"
+        rows="5"
+        cols="30"
+        placeholder="Escreva sua mensagem aqui"
+      ></textarea>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+      
+    </form>
+</section>
+
+<footer>
+  <div class="footer">
+
+    <div class="row">
+      <a href="https://github.com/migss69" target="_blank">
+        <i class="fa fa-github"></i>
+      </a>
+
+      <a href="https://www.instagram.com/migsswz" target="_blank">
+        <i class="fa fa-instagram"></i>
+      </a>
+
+      <a href="mailto:anthony.m.oliveira02@gmail.com" target="_blank">
+        <i class="fa fa-google"></i>
+      </a>
+
+  
+    </div>
+
+    <div class="row">
+      <ul>
+        <li><a href="tel:+5531998843829">(31) 99884 - 3829</a></li>
+        <li><a href="mailto:anthony.m.oliveira02@gmail.com">anthony.m.oliveira02@gmail.com</a></li>
+        <li><a href="https://www.google.com/maps/place/Bairro+Acaiaca,+Belo+Horizonte,+MG" target="_blank">Bairro Acaiaca, Belo Horizonte, MG</a></li>
+      </ul>
+      </ul>
+    </div>
+
+    <div class="row">
+      COTEMIG - Floresta 2025 || Designed By: Miguel Anthony
+    </div>
+
+  </div>
+</footer>
+
+
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <script>
+  window.addEventListener("load", () => {
+    const preloader = document.getElementById("preloader");
+
+    // adiciona a classe de transição
+    preloader.classList.add("fade-out");
+
+    // remove o loader depois da animação
+    setTimeout(() => {
+      preloader.style.display = "none";
+    }, 1200);
+  });
+</script>
+</body>
+</html>
